@@ -62,7 +62,7 @@ Available options:
 
 ### Server
 
-An HTTP Server. It's a [Wai] application. It has `Server.Proxy.proxyServer` and `Server.Setting.settingServer`
+An HTTP Server. It's a [Wai application](https://hackage.haskell.org/package/wai-3.2.1.1/docs/Network-Wai.html#t:Application). It has `Server.Proxy.proxyServer` and `Server.Setting.settingServer`
 as its sub applications.
 
 - Hackage - wai: https://hackage.haskell.org/package/wai
