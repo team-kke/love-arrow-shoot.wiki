@@ -108,7 +108,7 @@ Settings are order-sensitive. A path will be checked in the setting order. Setti
 
 ##### <img height='20' src='https://cloud.githubusercontent.com/assets/1013641/19618427/2e499416-9885-11e6-9e27-ee26883ef360.jpg'> Server.Setting.Static
 
-It provides static assets such as HTML, JS and CSS for the setting server. They are written with Elm, and
+It provides static assets such as HTML, JS and CSS for the setting server. They are written with [Elm](http://elm-lang.org/), and
 provided within the repo. You should set the static directory path with the `-s/--static` CLI option.
 
 - Hackage - wai-app-static: https://hackage.haskell.org/package/wai-app-static
