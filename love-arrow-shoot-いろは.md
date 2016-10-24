@@ -90,7 +90,7 @@ The auth pair is set in a config file (YAML).
 
 - Hackage - wai-extra: https://hackage.haskell.org/package/wai-extra
 
-##### <img height='20' src='https://cloud.githubusercontent.com/assets/1013641/19618427/2e499416-9885-11e6-9e27-ee26883ef360.jpg'> Server.Setting.API
+##### Server.Setting.API
 
 A Wai Application to handle API request to configure proxy settings. It does the following:
 
