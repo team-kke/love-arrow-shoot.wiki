@@ -73,7 +73,7 @@ as its sub applications.
 A Wai Application to proxy HTTP requests according to proxy settings. It proxies requests with
 a path not starting with `/__setting__`.
 
-<img height='20' src='https://cloud.githubusercontent.com/assets/1013641/19618427/2e499416-9885-11e6-9e27-ee26883ef360.jpg'> It dynamically reads proxy settings set by `Server.Setting.API`.
+It dynamically reads proxy settings set by `Server.Setting.API`.
 
 - Hackage - http-reverse-proxy: https://hackage.haskell.org/package/http-reverse-proxy
 
