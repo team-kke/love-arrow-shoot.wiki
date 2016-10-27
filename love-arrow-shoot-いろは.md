@@ -58,7 +58,7 @@ Available options:
 - `-c,--config` directs a config file (YAML)
   - A sample is included in this repo.
 - `-s,--staitc` directs a directory containing static files for `/__setting__` (`Server.Setting.Static`)
-  - The static assets are included within this repo, so you can just give the directory path.
+  - The static assets are included or can be built within this repo, so you can just give the directory path.
 
 ### Server
 
@@ -108,7 +108,7 @@ Settings are order-sensitive. A path will be checked in the setting order. Setti
 
 ##### <img height='20' src='https://cloud.githubusercontent.com/assets/1013641/19618427/2e499416-9885-11e6-9e27-ee26883ef360.jpg'> Server.Setting.Static
 
-It provides static assets such as HTML, JS and CSS for the setting server. They are written in [PureScript](http://purescript.org/) using purescript-halogen, and
+It serves static assets such as HTML, JS and CSS for the setting server. They are built with [PureScript](http://purescript.org/) using purescript-halogen, and
 provided within the repo. You should set the static directory path with the `-s/--static` CLI option.
 
 - Hackage - wai-app-static: https://hackage.haskell.org/package/wai-app-static
