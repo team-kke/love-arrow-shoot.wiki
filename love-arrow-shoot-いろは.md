@@ -94,9 +94,9 @@ The auth pair is set in a config file (YAML).
 
 A Wai Application to handle API request to configure proxy settings. It does the following:
 
-- GET `/__setting__/api/proxy` Return a list of proxy settings
-- POST `/__setting__/api/proxy` Register a new proxy setting
-- DELETE `/__setting__/api/proxy` Remove a proxy setting
+- GET `/__setting__/api/` Return a list of proxy settings
+- POST `/__setting__/api/` Register a new proxy setting
+- DELETE `/__setting__/api/` Remove a proxy setting
 
 Param types should be decided.
 
