@@ -106,14 +106,10 @@ the host and port.
 
 Settings are order-sensitive. A path will be checked in the setting order. Settings should be consistent.
 
-##### <img height='20' src='https://cloud.githubusercontent.com/assets/1013641/19618427/2e499416-9885-11e6-9e27-ee26883ef360.jpg'> Server.Setting.Static
+##### Server.Setting.Static
 
 It serves static assets such as HTML, JS and CSS for the setting server. They are built with [PureScript](http://purescript.org/) using purescript-halogen, and
 provided within the repo. You should set the static directory path with the `-s/--static` CLI option.
 
 - Hackage - wai-app-static: https://hackage.haskell.org/package/wai-app-static
 - purescript-halogen: https://github.com/slamdata/purescript-halogen
-
-## Project Status
-
-It's under development. Unimplemented parts are marked with an Umi face (<img height='20' src='https://cloud.githubusercontent.com/assets/1013641/19618427/2e499416-9885-11e6-9e27-ee26883ef360.jpg'>).
